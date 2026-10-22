@@ -1,0 +1,22 @@
+# Orchestration (LangChain)
+langchain
+langchain-core
+langchain-community          # document loaders
+langchain-text-splitters     # RecursiveCharacterTextSplitter, MarkdownHeaderTextSplitter
+
+# Embeddings + vector store
+langchain-huggingface        # SentenceTransformers wrapper
+sentence-transformers
+langchain-chroma
+chromadb
+
+# LLM (local, free)
+langchain-ollama
+
+# Extra ingestion formats (PDF / web page extras)
+pypdf
+beautifulsoup4
+requests
+
+# Config / keys
+python-dotenv
