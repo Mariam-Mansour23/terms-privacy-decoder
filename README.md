@@ -1,14 +1,14 @@
 # 🕵️‍♂️ Terms & Privacy Decoder
 
-**A Local Retrieval-Augmented Generation (RAG) System for App Privacy Policies**
+**A Local Retrieval-Augmented Generation (RAG) System for App Privacy Policies & Terms of Service**
 
 **Team Members:**
-* Mohamed Mahmoud
-* Mariam Mansour
 * Adham Samer
+* Mariam Mansour
+* Mohamed Mahmoud
 * Mohamed Sherif
 
-This project was built for the **Computers and Society** course to demonstrate the architecture, implementation, and demystification of RAG pipelines.
+This project was built for the **Computing and Society** course to demonstrate the architecture, implementation, and demystification of RAG pipelines.
 
 By grounding a Large Language Model (LLM) in a custom, offline vector database of privacy policies and terms of service, this system effectively eliminates AI hallucination and knowledge-cutoff limitations, providing accurately cited answers to users' privacy concerns.
 
@@ -27,6 +27,7 @@ This project is built 100% locally to ensure data privacy and zero API costs.
 * **Embedding Model:** HuggingFace `sentence-transformers/all-MiniLM-L6-v2`
 * **Vector Database:** [ChromaDB](https://www.trychroma.com/) (Persistent local storage)
 * **Generative LLM:** [Ollama](https://ollama.com/) running `llama3.2` locally
+* **User Interface:** [Streamlit](https://streamlit.io/) (single-page chat UI in app.py)
 
 ## 📂 Project Structure
 
@@ -41,6 +42,7 @@ terms-privacy-decoder/
 │   │   └── indexer.py        # Generates embeddings and builds the Chroma vector store
 │   └── generation/
 │       └── rag_chain.py      # Main pipeline: Retrieves context, augments prompt, and runs LLM
+├── app.py                    # User Interface using Streamlit
 ├── requirements.txt          # Python dependencies
 └── README.md                 # Project documentation
 ```
@@ -67,7 +69,7 @@ source .venv/bin/activate
 # .venv\Scripts\activate
 
 # Install all required Python packages
-pip install langchain langchain-community langchain-text-splitters chromadb sentence-transformers langchain-ollama langchain-chroma
+pip install -r requirements.txt
 ```
 
 ### 3. Download the Local LLM
@@ -95,7 +97,15 @@ python -m src.ingestion.indexer
 ### Step 2: Generation (Running the Interactive Chat)
 
 Start the interactive RAG pipeline to ask questions about the privacy policies.
+Make sure Ollama is running, then choose one option:
 
+**Option A: Web UI (Streamlit)**
+```bash
+streamlit run app.py
+```
+This opens the chat page at `http://localhost:8501`. Type your question in the chat box, and a typing indicator shows while the answer is generated. Use **Clear chat** to reset the conversation.
+
+**Option B: Terminal chat**
 ```bash
 python -m src.generation.rag_chain
 ```

@@ -20,3 +20,6 @@ requests
 
 # Config / keys
 python-dotenv
+
+# UI
+streamlit
