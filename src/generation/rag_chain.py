@@ -5,13 +5,13 @@ run from the repo root:
     python -m src.generation.rag_chain
  
 WHAT THIS FILE DOES (overview):
-    PART 1 - Imports & settings : Tools to connect the database to the AI.
-    PART 2 - format_docs()      : Formats the retrieved text chunks so the AI
-                                  knows which app they came from.
-    PART 3 - find_apps()        : Detects which apps the question mentions.
-    PART 4 - build_pipeline()   : The main assembly line. It connects the
-                                  search engine, the instructions, and the AI.
-    PART 5 - main block         : Interactive chat in the terminal.
+    PART 1 - Imports & settings     : Tools to connect the database to the AI.
+    PART 2 - format_docs()          : Formats the retrieved text chunks so the AI
+                                      knows which app they came from.
+    PART 3 - find_apps()            : Detects which apps the question mentions.
+    PART 4 - build_rag_pipeline()   : The main assembly line. It connects the
+                                       search engine, the instructions, and the AI.
+    PART 5 - main block             : Interactive chat in the terminal.
 """
  
 # ---------------------------------------------------------------------------

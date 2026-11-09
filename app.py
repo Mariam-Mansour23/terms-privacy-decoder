@@ -30,7 +30,7 @@ st.set_page_config(page_title="Terms & Privacy Decoder", page_icon="🕵️", la
 
 # ---------------------------------------------------------------------------
 # PART 2: STYLING (CSS)
-# Colors come from the Hayah reference pages:
+# Colors:
 #   #4E2209 dark brown | #F9F5E7 beige | #C6A196 rose | #E3CACA light pink
 # ---------------------------------------------------------------------------
 st.markdown("""

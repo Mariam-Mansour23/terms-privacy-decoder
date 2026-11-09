@@ -44,7 +44,7 @@ RAW_DIR = Path("data/raw")
 # ---------------------------------------------------------------------------
 def load_documents(raw_dir: Path = RAW_DIR) -> list[Document]:
     """Walk raw_dir and return one Document per file, with metadata."""
-    docs = []  # we will fill this list and return it at the end
+    docs = [] 
 
     # rglob("*.md") = look inside raw_dir AND all its sub-folders, for every .md file.
     for path in raw_dir.rglob("*.md"):
